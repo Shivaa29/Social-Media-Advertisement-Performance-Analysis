@@ -1,0 +1,201 @@
+ad_id,campaign_id,ad_platform,ad_type,target_gender,target_age_group,target_interests,No_of_Interests
+1,28,Facebook,Video,Female,35-44,"art, technology",2
+2,33,Facebook,Stories,All,25-34,"travel, photography",2
+3,20,Instagram,Carousel,All,25-34,technology,1
+4,28,Facebook,Stories,Female,25-34,news,1
+5,24,Instagram,Image,Female,25-34,news,1
+6,33,Facebook,Video,Male,25-34,"finance, health",2
+7,9,Facebook,Image,Female,18-24,"fashion, gaming",2
+8,13,Facebook,Carousel,All,25-34,technology,1
+9,49,Instagram,Stories,All,35-44,"fitness, lifestyle",2
+10,17,Facebook,Stories,Female,18-24,art,1
+11,37,Facebook,Carousel,All,35-44,fashion,1
+12,45,Facebook,Stories,Female,35-44,"gaming, technology",2
+13,6,Facebook,Stories,Female,All,"health, food",2
+14,21,Instagram,Image,Female,35-44,"finance, lifestyle",2
+15,28,Facebook,Stories,All,All,fashion,1
+16,18,Facebook,Video,Female,35-44,"food, gaming",2
+17,48,Instagram,Image,All,35-44,"sports, travel",2
+18,30,Facebook,Video,Male,18-24,photography,1
+19,3,Facebook,Video,Female,18-24,gaming,1
+20,38,Instagram,Image,Male,35-44,"art, travel",2
+21,22,Instagram,Video,All,25-34,art,1
+22,30,Facebook,Stories,Male,35-44,finance,1
+23,33,Facebook,Image,All,18-24,news,1
+24,23,Facebook,Video,Female,All,technology,1
+25,29,Facebook,Video,Male,25-34,"travel, technology",2
+26,42,Facebook,Image,Female,All,"gaming, health",2
+27,4,Instagram,Video,Female,All,"health, fashion",2
+28,48,Facebook,Image,Female,25-34,"finance, travel",2
+29,23,Instagram,Carousel,All,18-24,"lifestyle, news",2
+30,49,Facebook,Carousel,Female,25-34,sports,1
+31,21,Facebook,Image,Female,25-34,fashion,1
+32,29,Instagram,Stories,All,18-24,sports,1
+33,15,Instagram,Carousel,Female,All,photography,1
+34,26,Instagram,Stories,Female,35-44,"sports, technology",2
+35,18,Instagram,Image,Female,25-34,"travel, finance",2
+36,37,Facebook,Video,Male,18-24,"gaming, health",2
+37,46,Facebook,Carousel,All,35-44,"gaming, travel",2
+38,2,Facebook,Stories,Male,25-34,"finance, technology",2
+39,34,Instagram,Stories,All,35-44,"lifestyle, gaming",2
+40,21,Facebook,Stories,All,All,"health, finance",2
+41,38,Facebook,Carousel,All,25-34,photography,1
+42,19,Facebook,Video,Female,25-34,health,1
+43,35,Facebook,Video,All,All,fitness,1
+44,40,Facebook,Video,Female,18-24,"fashion, gaming",2
+45,38,Facebook,Carousel,Female,All,"sports, gaming",2
+46,10,Instagram,Carousel,All,35-44,"technology, travel",2
+47,17,Instagram,Image,Female,35-44,"fitness, sports",2
+48,42,Facebook,Carousel,All,All,"finance, lifestyle",2
+49,11,Facebook,Stories,All,25-34,finance,1
+50,5,Instagram,Stories,Female,35-44,news,1
+51,26,Instagram,Carousel,All,18-24,photography,1
+52,2,Instagram,Stories,Female,35-44,"health, lifestyle",2
+53,13,Facebook,Stories,Female,25-34,sports,1
+54,29,Instagram,Image,Female,25-34,"technology, travel",2
+55,39,Instagram,Carousel,Male,35-44,gaming,1
+56,1,Instagram,Stories,Female,35-44,news,1
+57,32,Instagram,Video,Female,All,lifestyle,1
+58,39,Facebook,Image,Male,18-24,"travel, health",2
+59,31,Instagram,Stories,Male,18-24,lifestyle,1
+60,38,Facebook,Stories,All,35-44,health,1
+61,38,Instagram,Carousel,All,35-44,"sports, photography",2
+62,20,Facebook,Image,Male,All,"fashion, lifestyle",2
+63,3,Facebook,Video,Male,35-44,"sports, lifestyle",2
+64,33,Facebook,Stories,Female,18-24,news,1
+65,4,Facebook,Stories,Female,All,finance,1
+66,22,Facebook,Video,All,All,"photography, finance",2
+67,40,Facebook,Carousel,All,18-24,"technology, travel",2
+68,17,Facebook,Image,All,18-24,sports,1
+69,13,Facebook,Stories,Female,18-24,health,1
+70,42,Facebook,Stories,Female,18-24,"travel, technology",2
+71,21,Facebook,Stories,Male,All,"art, fashion",2
+72,32,Facebook,Image,All,35-44,travel,1
+73,47,Facebook,Stories,Female,25-34,fitness,1
+74,17,Instagram,Image,Female,18-24,"finance, lifestyle",2
+75,37,Facebook,Stories,Female,18-24,news,1
+76,11,Facebook,Video,Female,18-24,"technology, news",2
+77,4,Facebook,Stories,Male,35-44,"fashion, photography",2
+78,26,Facebook,Image,Female,18-24,"gaming, photography",2
+79,17,Instagram,Carousel,Female,25-34,"travel, art",2
+80,46,Facebook,Stories,Male,35-44,lifestyle,1
+81,29,Instagram,Carousel,All,25-34,"fitness, photography",2
+82,24,Facebook,Stories,Female,18-24,food,1
+83,29,Facebook,Video,All,All,"health, art",2
+84,8,Facebook,Image,Female,35-44,health,1
+85,20,Facebook,Carousel,Female,18-24,"finance, sports",2
+86,20,Facebook,Image,Female,All,"fashion, gaming",2
+87,31,Instagram,Image,All,18-24,"health, fashion",2
+88,20,Facebook,Image,Female,25-34,"news, travel",2
+89,1,Facebook,Carousel,Female,25-34,finance,1
+90,18,Instagram,Stories,Male,35-44,"fitness, gaming",2
+91,37,Facebook,Video,All,18-24,"travel, gaming",2
+92,4,Facebook,Carousel,Female,35-44,gaming,1
+93,34,Instagram,Carousel,Male,All,fashion,1
+94,14,Facebook,Video,Female,35-44,news,1
+95,36,Instagram,Image,All,25-34,fashion,1
+96,24,Facebook,Stories,Male,35-44,news,1
+97,45,Instagram,Image,All,25-34,"health, sports",2
+98,3,Facebook,Stories,Female,18-24,"sports, finance",2
+99,8,Facebook,Image,Female,35-44,"photography, fitness",2
+100,50,Instagram,Image,Female,25-34,"art, photography",2
+101,42,Facebook,Video,All,18-24,art,1
+102,46,Facebook,Image,All,25-34,"food, fashion",2
+103,22,Facebook,Stories,Female,35-44,"health, fitness",2
+104,20,Facebook,Carousel,All,18-24,food,1
+105,25,Instagram,Image,All,35-44,art,1
+106,22,Facebook,Stories,Female,All,"news, fashion",2
+107,25,Instagram,Carousel,All,25-34,fashion,1
+108,37,Facebook,Carousel,Male,18-24,photography,1
+109,8,Facebook,Stories,All,35-44,"travel, fashion",2
+110,23,Instagram,Image,Male,18-24,"fitness, finance",2
+111,42,Facebook,Stories,Female,All,lifestyle,1
+112,15,Facebook,Video,All,35-44,food,1
+113,15,Instagram,Image,Female,18-24,"fitness, finance",2
+114,38,Facebook,Stories,Female,18-24,"news, health",2
+115,24,Facebook,Carousel,Female,All,"lifestyle, technology",2
+116,4,Facebook,Video,All,All,lifestyle,1
+117,42,Facebook,Stories,All,18-24,"finance, travel",2
+118,8,Facebook,Stories,All,All,"health, sports",2
+119,44,Instagram,Carousel,All,35-44,health,1
+120,17,Facebook,Image,Male,All,news,1
+121,25,Facebook,Video,Male,35-44,news,1
+122,10,Facebook,Stories,All,35-44,health,1
+123,33,Facebook,Carousel,All,18-24,"finance, sports",2
+124,34,Instagram,Image,Female,All,"technology, lifestyle",2
+125,32,Instagram,Carousel,Female,18-24,photography,1
+126,38,Facebook,Carousel,All,25-34,art,1
+127,47,Facebook,Stories,Female,All,"gaming, travel",2
+128,41,Instagram,Carousel,Male,18-24,"fitness, art",2
+129,10,Facebook,Carousel,Female,35-44,sports,1
+130,22,Facebook,Image,Female,25-34,food,1
+131,17,Facebook,Image,Male,25-34,photography,1
+132,1,Facebook,Carousel,Female,18-24,news,1
+133,30,Facebook,Video,Male,All,"technology, health",2
+134,25,Facebook,Image,Female,All,"health, gaming",2
+135,47,Instagram,Stories,Male,18-24,sports,1
+136,7,Facebook,Stories,Female,35-44,fashion,1
+137,7,Facebook,Image,Female,All,health,1
+138,7,Instagram,Stories,All,18-24,food,1
+139,12,Facebook,Stories,Male,18-24,photography,1
+140,2,Facebook,Image,Female,All,photography,1
+141,44,Instagram,Stories,Male,35-44,travel,1
+142,29,Facebook,Image,All,All,"finance, news",2
+143,10,Facebook,Stories,Female,35-44,"health, fitness",2
+144,34,Instagram,Stories,Female,18-24,"fitness, health",2
+145,20,Facebook,Carousel,Male,25-34,travel,1
+146,4,Facebook,Video,Female,All,gaming,1
+147,38,Facebook,Carousel,All,35-44,finance,1
+148,8,Facebook,Carousel,Male,All,"finance, photography",2
+149,11,Facebook,Stories,All,18-24,"health, fitness",2
+150,24,Facebook,Carousel,All,All,sports,1
+151,34,Facebook,Carousel,All,35-44,fashion,1
+152,24,Instagram,Carousel,Male,18-24,"gaming, news",2
+153,46,Facebook,Video,All,18-24,photography,1
+154,27,Instagram,Stories,Female,All,"fitness, technology",2
+155,30,Facebook,Video,All,25-34,food,1
+156,33,Instagram,Video,Female,18-24,"fitness, health",2
+157,32,Instagram,Stories,Male,All,"news, sports",2
+158,24,Instagram,Carousel,Female,18-24,fashion,1
+159,13,Instagram,Stories,All,25-34,"finance, travel",2
+160,42,Instagram,Stories,All,25-34,"news, art",2
+161,15,Facebook,Image,Female,18-24,"art, finance",2
+162,6,Instagram,Carousel,All,35-44,gaming,1
+163,29,Facebook,Carousel,Female,25-34,photography,1
+164,25,Instagram,Stories,Male,25-34,fashion,1
+165,6,Facebook,Carousel,Male,25-34,gaming,1
+166,14,Instagram,Image,All,All,fashion,1
+167,42,Instagram,Carousel,All,25-34,art,1
+168,39,Facebook,Image,Male,All,"travel, finance",2
+169,17,Facebook,Video,Female,All,art,1
+170,40,Instagram,Image,Male,35-44,sports,1
+171,13,Instagram,Stories,Male,All,health,1
+172,9,Facebook,Stories,Female,18-24,fitness,1
+173,47,Facebook,Stories,Male,All,"gaming, food",2
+174,27,Facebook,Carousel,Female,35-44,"travel, finance",2
+175,3,Facebook,Image,Male,25-34,"lifestyle, fitness",2
+176,13,Instagram,Video,All,25-34,technology,1
+177,46,Instagram,Carousel,Female,35-44,travel,1
+178,24,Facebook,Stories,All,18-24,art,1
+179,5,Instagram,Stories,All,35-44,art,1
+180,47,Instagram,Image,Male,18-24,"finance, sports",2
+181,37,Instagram,Stories,Male,35-44,"gaming, art",2
+182,44,Instagram,Image,Female,35-44,"fashion, news",2
+183,20,Instagram,Stories,All,All,gaming,1
+184,40,Instagram,Image,Male,25-34,travel,1
+185,36,Instagram,Carousel,Female,All,"sports, food",2
+186,9,Facebook,Carousel,All,All,fitness,1
+187,31,Facebook,Image,All,25-34,art,1
+188,9,Instagram,Image,Female,18-24,"sports, health",2
+189,41,Facebook,Image,All,All,"fashion, technology",2
+190,33,Facebook,Image,Male,18-24,"photography, technology",2
+191,19,Facebook,Image,All,25-34,lifestyle,1
+192,47,Facebook,Carousel,Female,35-44,fashion,1
+193,5,Instagram,Carousel,All,25-34,finance,1
+194,41,Facebook,Image,All,18-24,"food, travel",2
+195,9,Instagram,Carousel,Female,35-44,"technology, fashion",2
+196,12,Facebook,Stories,Male,35-44,"gaming, sports",2
+197,9,Facebook,Stories,All,All,"lifestyle, gaming",2
+198,34,Facebook,Video,All,35-44,"fitness, lifestyle",2
+199,15,Instagram,Video,Male,25-34,"art, news",2
+200,44,Instagram,Carousel,Male,18-24,photography,1
